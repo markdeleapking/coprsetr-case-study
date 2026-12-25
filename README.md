@@ -2,7 +2,7 @@
 
 **Compliance guides, policy templates and a trust center for companies that have to prove their security to buyers and auditors.**
 
-[Live site](https://coprsetr.com) · Built and run by [Mark King](https://markdeleapking.com)
+[Live site](https://coprsetr.com) · Built and run by [Mark DeLeap King](https://markdeleapking.com)
 
 ![Coprsetr home page](screenshots/desktop.png)
 
